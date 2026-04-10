@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B444931-BC90-BF85-1AFC-5621FEEEFB2A}|GEN_AI_LAB5\\GEN_AI_LAB5.csproj|d:\\iti\\ai_gen\\gen_ai_lab5\\gen_ai_lab5\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B444931-BC90-BF85-1AFC-5621FEEEFB2A}|GEN_AI_LAB5\\GEN_AI_LAB5.csproj|solutionrelative:gen_ai_lab5\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B444931-BC90-BF85-1AFC-5621FEEEFB2A}|GEN_AI_LAB5\\GEN_AI_LAB5.csproj|d:\\iti\\ai_gen\\gen_ai_lab5\\gen_ai_lab5\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B444931-BC90-BF85-1AFC-5621FEEEFB2A}|GEN_AI_LAB5\\GEN_AI_LAB5.csproj|solutionrelative:gen_ai_lab5\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B444931-BC90-BF85-1AFC-5621FEEEFB2A}|GEN_AI_LAB5\\GEN_AI_LAB5.csproj|d:\\iti\\ai_gen\\gen_ai_lab5\\gen_ai_lab5\\models\\questionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B444931-BC90-BF85-1AFC-5621FEEEFB2A}|GEN_AI_LAB5\\GEN_AI_LAB5.csproj|solutionrelative:gen_ai_lab5\\models\\questionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a83394e3-39c2-4678-a3c8-364b69d78fd3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AIService.cs",
+              "DocumentMoniker": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\GEN_AI_LAB5\\Services\\AIService.cs",
+              "RelativeDocumentMoniker": "GEN_AI_LAB5\\Services\\AIService.cs",
+              "ToolTip": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\GEN_AI_LAB5\\Services\\AIService.cs",
+              "RelativeToolTip": "GEN_AI_LAB5\\Services\\AIService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:56:00.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AIController.cs",
+              "DocumentMoniker": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\GEN_AI_LAB5\\Controllers\\AIController.cs",
+              "RelativeDocumentMoniker": "GEN_AI_LAB5\\Controllers\\AIController.cs",
+              "ToolTip": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\GEN_AI_LAB5\\Controllers\\AIController.cs",
+              "RelativeToolTip": "GEN_AI_LAB5\\Controllers\\AIController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:43:20.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuestionRequest.cs",
+              "DocumentMoniker": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\GEN_AI_LAB5\\Models\\QuestionRequest.cs",
+              "RelativeDocumentMoniker": "GEN_AI_LAB5\\Models\\QuestionRequest.cs",
+              "ToolTip": "D:\\ITI\\AI_GEN\\GEN_AI_LAB5\\GEN_AI_LAB5\\Models\\QuestionRequest.cs",
+              "RelativeToolTip": "GEN_AI_LAB5\\Models\\QuestionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:43:02.502Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

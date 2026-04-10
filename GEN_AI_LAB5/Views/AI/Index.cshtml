@@ -1,0 +1,39 @@
+@model GEN_AI_LAB5.Models.QuestionRequest
+@{
+    ViewData["Title"] = "AI Assistant";
+}
+
+<div class="ai-page">
+    <div class="ai-card">
+        <div class="ai-header">
+            <p class="ai-eyebrow">MVC + HttpClient</p>
+            <h1>Ask the AI Assistant</h1>
+            <p class="ai-subtitle">Type a question and send it to the configured n8n webhook.</p>
+        </div>
+
+        <form asp-controller="AI" asp-action="Ask" method="post" class="ai-form">
+            @Html.AntiForgeryToken()
+            <div class="mb-3">
+                <label asp-for="Question" class="form-label">Question</label>
+                <input asp-for="Question" class="form-control form-control-lg" placeholder="Ask your question here" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+        </form>
+
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <div class="alert alert-warning mt-4" role="alert">
+                @ViewBag.ErrorMessage
+            </div>
+        }
+
+        @if (ViewBag.Answer != null)
+        {
+            <div class="ai-response mt-4">
+                <h2>Response</h2>
+                <p><strong>Question:</strong> @Model.Question</p>
+                <p><strong>Answer:</strong> @ViewBag.Answer</p>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,72 @@
+﻿using GEN_AI_LAB5.Models;
+using GEN_AI_LAB5.Services;
+using Microsoft.AspNetCore.Mvc;
+
+namespace GEN_AI_LAB5.Controllers
+{
+    public class AIController : Controller
+    {
+        private readonly IAIService _aiService;
+
+        public AIController(IAIService aiService)
+        {
+            _aiService = aiService;
+        }
+
+        [HttpGet]
+        public IActionResult Index()
+        {
+            return View(new QuestionRequest());
+        }
+
+        [HttpPost]
+        [HttpPost("api/webhook")]
+        [Route("AI/Ask")]
+        [IgnoreAntiforgeryToken]
+        public async Task<IActionResult> Ask([FromBody] QuestionRequest? request = null, [FromForm] string? question = null)
+        {
+            bool isJson = HttpContext.Request.HasJsonContentType();
+
+            if (!isJson)
+            {
+                var model = new QuestionRequest { Question = question ?? string.Empty };
+
+                if (string.IsNullOrWhiteSpace(model.Question))
+                {
+                    ViewBag.ErrorMessage = "Please enter a question before submitting.";
+                    return View("Index", model);
+                }
+
+                try
+                {
+                    var response = await _aiService.AskAsync(model);
+                    ViewBag.Answer = response.Answer;
+                }
+                catch (Exception)
+                {
+                    ViewBag.ErrorMessage = "We could not reach the AI service right now. Please try again in a moment.";
+                }
+
+                return View("Index", model);
+            }
+            else
+            {
+                if (request == null || string.IsNullOrWhiteSpace(request.UserPrompt))
+                {
+                    return BadRequest(new AIResponse { Answer = "Invalid request" });
+                }
+
+                try
+                {
+                    var questionRequest = new QuestionRequest { Question = request.UserPrompt };
+                    var response = await _aiService.AskAsync(questionRequest);
+                    return Ok(response);
+                }
+                catch (Exception)
+                {
+                    return StatusCode(500, new AIResponse { Answer = "An error occurred processing your request" });
+                }
+            }
+        }
+    }
+}
